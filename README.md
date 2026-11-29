@@ -199,11 +199,10 @@ The final email contains:
 - One thing to learn today
 - Career signal
 
-Add a screenshot of the generated email here:
+<img width="1920" height="3790" alt="image" src="https://github.com/user-attachments/assets/46f5e567-0282-4282-819a-f9fb6d087a8e" />
 
-```text
-docs/email-preview.png
-```
+
+
 
 ---
 
@@ -266,8 +265,38 @@ Google Apps Script
 ```
 
 ---
+## ✨ Key Features
 
-## 👩‍💻 Author
+- Collects AI news from Google News RSS
+- Covers 5 manually defined AI topics
+- Collects up to 25 candidate articles
+- Uses Gemini API for AI-powered filtering
+- Removes duplicate and low-value stories
+- Selects the top 5 important developments
+- Generates career-impact analysis
+- Creates a formatted HTML email
+- Sends the digest automatically through Gmail
+- Runs daily using a Google Apps Script trigger
+
+---
+## ⚙️ Setup
+
+1. Create a Google Apps Script project.
+2. Add the contents of `Code.gs`.
+3. Create a Gemini API key using Google AI Studio.
+4. Store the API key in Apps Script Script Properties:
+
+   `GEMINI_API_KEY`
+
+5. Set up a time-driven trigger for `runDailyDigest()`.
+6. Authorize the required Google services.
+7. Run the workflow.
+
+> Do not hardcode your Gemini API key in the source code or commit it to GitHub.
+
+
+---
+## 👩‍💻Note
 
 **Vidhyalakshmi Ramanujan**
 
